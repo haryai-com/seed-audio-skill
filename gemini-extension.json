@@ -1,0 +1,13 @@
+{
+  "name": "haryai-seed-audio",
+  "version": "1.0.0",
+  "description": "Make audio with Seed Audio 1.5: voiceovers, dialogue with music and effects, sound for a video, dubbing into 30 languages, track separation, 8% off via HaryAI.",
+  "settings": [
+    {
+      "name": "HaryAI API key",
+      "description": "Your key from https://haryai.com/en/dashboard. The skill also reads it from ~/.haryai/key.",
+      "envVar": "HARYAI_KEY",
+      "sensitive": true
+    }
+  ]
+}

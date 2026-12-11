@@ -1,0 +1,27 @@
+{
+  "name": "haryai-seed-audio",
+  "displayName": "Seed Audio by HaryAI",
+  "description": "Make audio with Seed Audio 1.5: voiceovers, dialogue with music and effects, sound for a video, dubbing into 30 languages, track separation, 8% off via HaryAI.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "HaryAI (JustOG, Inc.)",
+    "url": "https://haryai.com"
+  },
+  "homepage": "https://haryai.com",
+  "license": "MIT",
+  "keywords": [
+    "seed audio",
+    "seed-audio",
+    "bytedance",
+    "text to audio",
+    "ai dubbing",
+    "voiceover",
+    "audio separation"
+  ],
+  "suggestedPrompts": [
+    "Dub this interview into Japanese and give me the video back",
+    "Add sound to this silent clip",
+    "Write and voice a 20 second radio ad with two speakers and music"
+  ]
+}
