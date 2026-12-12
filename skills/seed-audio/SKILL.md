@@ -43,7 +43,7 @@ How the price works: per second of audio it generates, at the task's price. A vi
 - With a video, describe the audio you want; the model reads the frames itself.
 - For a separation, say which tracks you want ("two tracks: all voices, and music with effects together").
 
-Voices: a preset voice is `--ref-audio speaker://<voice id>`, from the BytePlus voice list (https://docs.byteplus.com/en/docs/byteplusvoice/tts-voice-list) or Volcengine's (https://www.volcengine.com/docs/6561/1257544). To keep a voice across requests, pass the same preset or the same reference clip each time. Voices registered elsewhere (`file://`) are not accepted.
+Voices: a preset voice is `--ref-audio speaker://<voice id>`, from https://haryai.com/voices.json (every preset voice with its name, language, gender and the vendor's sample; `speaker` is the value to pass). To keep a voice across requests, pass the same preset or the same reference clip each time. Voices registered elsewhere (`file://`) are not accepted.
 
 ## Which model
 

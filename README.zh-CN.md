@@ -57,4 +57,4 @@ node ~/.claude/skills/seed-audio/scripts/seed-audio.mjs --dub interview.mp4 --la
 - [plugins](https://github.com/haryai-com/plugins)：Claude Code 和 Codex 用的 HaryAI 插件，视频、图片、音频和对话模型都能用
 - 接口文档：[docs/audio.md](https://haryai.com/docs/audio.md)
 
-MIT 许可。价格截至 2026-12-11。
+MIT 许可。价格截至 2026-12-12。
