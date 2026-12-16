@@ -57,4 +57,4 @@ Paid from your HaryAI balance per minute of generated audio, at 8% off the offic
 - [plugins](https://github.com/haryai-com/plugins): the HaryAI plugin for Claude Code and Codex, every video, image, audio and chat model
 - API reference: [docs/audio.md](https://haryai.com/docs/audio.md)
 
-MIT. Prices as of 2026-12-12.
+MIT. Prices as of 2026-12-16.
